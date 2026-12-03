@@ -59,3 +59,10 @@ gitcreds::gitcreds_set()
 usethis::git_sitrep()
 
 usethis::use_github(private = FALSE)
+
+# now add a plot of bill_length_mm vs bill_depth_mm to R/analysis.R,
+# then stage and commit in the Git tab
+# boxplot of body mass
+p2 <- ggplot(penguins, aes(x = bill_length_mm, y = bill_depth_mm)) +
+  geom_boxplot() +
+  labs(x = "Bill Length", y = "Bill Depth")
