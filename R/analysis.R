@@ -49,3 +49,13 @@ aggregate(body_mass_g ~ species + sex, data = penguins, FUN = mean)
 git_status()
 
 cat(git_diff()$patch)
+
+
+
+usethis::create_github_token()
+
+gitcreds::gitcreds_set()
+
+usethis::git_sitrep()
+
+usethis::use_github(private = TRUE)
