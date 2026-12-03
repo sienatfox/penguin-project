@@ -58,4 +58,4 @@ gitcreds::gitcreds_set()
 
 usethis::git_sitrep()
 
-usethis::use_github(private = TRUE)
+usethis::use_github(private = FALSE)
