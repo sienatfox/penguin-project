@@ -66,3 +66,5 @@ usethis::use_github(private = FALSE)
 p2 <- ggplot(penguins, aes(x = bill_length_mm, y = bill_depth_mm)) +
   geom_boxplot() +
   labs(x = "Bill Length", y = "Bill Depth")
+
+# new comment
